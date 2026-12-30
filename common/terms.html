@@ -348,9 +348,10 @@
     A <a>map</a> is a <a>node object</a>
     if it exists outside of the JSON-LD <a>context</a> and:
     <ul>
-      <li>it does not contain the <code>@value</code>, <code>@list</code>, or <code>@set</code> keywords, or</li>
+      <li>it does not contain the <code>@value</code>, <code>@list</code>, or <code>@set</code> keywords,</li>
       <li>it is not the top-most <a>map</a> in the JSON-LD document
-        consisting of no other <a>entries</a> than <code>@graph</code> and <code>@context</code>.</li>
+        consisting of no other <a>entries</a> than <code>@graph</code> and <code>@context</code>, and</li>
+      <li class="changed">it is not a <a>graph object</a>.</li>
     </ul>
     The <a>entries</a> of a <a>node object</a> whose keys are not keywords are also called <a>properties</a> of the <a>node object</a>.
     See the <a data-cite="JSON-LD11#node-objects">Node Objects</a> section of JSON-LD 1.1 for a normative description.
